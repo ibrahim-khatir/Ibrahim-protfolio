@@ -1,0 +1,1077 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="Ibrahim Khatir - Cloud Engineer specializing in AWS, cloud infrastructure, automation, and DevOps technologies.">
+
+  <meta name="theme-color" content="#080b14">
+
+  <title>Ibrahim Khatir | Cloud&Devops Engineer</title>
+
+  <style>
+    /* =========================
+       GLOBAL STYLES
+    ========================== */
+
+    :root {
+      --bg: #080b14;
+      --surface: #101625;
+      --surface-light: #151e30;
+      --border: rgba(255,255,255,0.08);
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #60a5fa;
+      --accent2: #a78bfa;
+      --gradient: linear-gradient(135deg, #60a5fa, #a78bfa);
+      --radius: 16px;
+      --container: 1120px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 90px;
+    }
+
+    body {
+      font-family: Inter, -apple-system, BlinkMacSystemFont,
+        "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input, textarea {
+      font: inherit;
+    }
+
+    button {
+      cursor: pointer;
+    }
+
+    .container {
+      width: min(90%, var(--container));
+      margin: auto;
+    }
+
+    .section {
+      padding: 105px 0;
+    }
+
+    .section-heading {
+      margin-bottom: 45px;
+    }
+
+    .eyebrow {
+      color: var(--accent);
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+
+    h2 {
+      font-size: clamp(2rem, 4vw, 2.8rem);
+      line-height: 1.2;
+      margin-top: 12px;
+      letter-spacing: -1px;
+    }
+
+    .section-description {
+      color: var(--muted);
+      max-width: 580px;
+      margin-top: 15px;
+    }
+
+    /* =========================
+       NAVIGATION
+    ========================== */
+
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(8,11,20,0.85);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-content {
+      height: 76px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 1.35rem;
+      font-weight: 800;
+      letter-spacing: -1px;
+    }
+
+    .logo span {
+      color: var(--accent);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 32px;
+      align-items: center;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      font-size: 0.92rem;
+      transition: 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    .nav-cta {
+      background: var(--gradient);
+      padding: 10px 19px;
+      color: #080b14 !important;
+      border-radius: 8px;
+      font-weight: 700 !important;
+    }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      color: white;
+      border: none;
+      font-size: 1.7rem;
+    }
+
+    /* =========================
+       HERO
+    ========================== */
+
+    .hero {
+      min-height: 690px;
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      width: 550px;
+      height: 550px;
+      background: #2563eb;
+      opacity: 0.10;
+      filter: blur(150px);
+      border-radius: 50%;
+      top: -150px;
+      right: -150px;
+      pointer-events: none;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      max-width: 790px;
+    }
+
+    .availability {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      padding: 8px 15px;
+      border-radius: 30px;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-bottom: 30px;
+    }
+
+    .availability-dot {
+      width: 8px;
+      height: 8px;
+      background: #22c55e;
+      border-radius: 50%;
+      box-shadow: 0 0 12px #22c55e;
+    }
+
+    .hero h1 {
+      font-size: clamp(3rem, 8vw, 5.7rem);
+      line-height: 1.08;
+      letter-spacing: -4px;
+      font-weight: 800;
+    }
+
+    .gradient-text {
+      background: var(--gradient);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero-description {
+      max-width: 620px;
+      color: var(--muted);
+      font-size: 1.1rem;
+      margin: 25px 0 35px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .btn {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      padding: 13px 24px;
+      border-radius: 9px;
+      font-weight: 700;
+      transition: 0.3s;
+      border: 1px solid var(--border);
+    }
+
+    .btn-primary {
+      background: var(--gradient);
+      color: #080b14;
+      border: none;
+    }
+
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--text);
+    }
+
+    .btn:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 30px rgba(96,165,250,0.15);
+    }
+
+    /* =========================
+       ABOUT
+    ========================== */
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 55px;
+      align-items: start;
+    }
+
+    .about-text p {
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+
+    .about-highlight {
+      border-left: 3px solid var(--accent);
+      padding: 15px 20px;
+      background: var(--surface);
+      border-radius: 0 10px 10px 0;
+      margin-top: 25px;
+      color: var(--text);
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 13px;
+    }
+
+    .skill {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 16px;
+      border-radius: 10px;
+      color: var(--text);
+      font-size: 0.92rem;
+      transition: 0.3s;
+    }
+
+    .skill:hover {
+      border-color: var(--accent);
+      transform: translateY(-3px);
+    }
+
+    .skill span {
+      color: var(--accent);
+      margin-right: 8px;
+    }
+
+    /* =========================
+       PROJECTS
+    ========================== */
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .project-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      transition: 0.35s;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .project-card:hover {
+      transform: translateY(-7px);
+      border-color: rgba(96,165,250,0.5);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    }
+
+    .project-visual {
+      height: 175px;
+      background: linear-gradient(135deg, #172b4d, #252047);
+      display: grid;
+      place-items: center;
+      font-size: 3.5rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .project-content {
+      padding: 25px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .project-number {
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    .project-content h3 {
+      font-size: 1.25rem;
+      margin: 10px 0;
+    }
+
+    .project-content p {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-bottom: 20px;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 23px;
+    }
+
+    .tag {
+      background: var(--surface-light);
+      border: 1px solid var(--border);
+      color: #bfdbfe;
+      font-size: 0.75rem;
+      padding: 5px 10px;
+      border-radius: 5px;
+    }
+
+    .project-links {
+      display: flex;
+      gap: 18px;
+      margin-top: auto;
+      padding-top: 10px;
+    }
+
+    .project-links a {
+      color: var(--accent);
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    .project-links a:hover {
+      color: var(--accent2);
+    }
+
+    /* =========================
+       CONTACT
+    ========================== */
+
+    .contact-wrapper {
+      display: grid;
+      grid-template-columns: 0.8fr 1.2fr;
+      gap: 55px;
+      align-items: start;
+    }
+
+    .contact-info p {
+      color: var(--muted);
+      margin-top: 15px;
+    }
+
+    .social-links {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      margin-top: 30px;
+    }
+
+    .social-links a {
+      color: var(--accent);
+      transition: 0.3s;
+    }
+
+    .social-links a:hover {
+      color: var(--accent2);
+    }
+
+    .contact-form {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 30px;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 0.9rem;
+    }
+
+    .form-group input,
+    .form-group textarea {
+      width: 100%;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: white;
+      border-radius: 8px;
+      padding: 13px 15px;
+      outline: none;
+      transition: 0.3s;
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus {
+      border-color: var(--accent);
+    }
+
+    .form-group textarea {
+      min-height: 140px;
+      resize: vertical;
+    }
+
+    .form-submit {
+      width: 100%;
+      border: none;
+      font-size: 1rem;
+    }
+
+    /* =========================
+       FOOTER
+    ========================== */
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 30px 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+
+    footer span {
+      color: var(--accent);
+    }
+
+    /* =========================
+       ANIMATIONS
+    ========================== */
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(25px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* =========================
+       RESPONSIVE DESIGN
+    ========================== */
+
+    @media (max-width: 850px) {
+      .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .about-grid,
+      .contact-wrapper {
+        grid-template-columns: 1fr;
+        gap: 35px;
+      }
+    }
+
+    @media (max-width: 650px) {
+      .section {
+        padding: 75px 0;
+      }
+
+      .nav-links {
+        position: absolute;
+        top: 76px;
+        left: 0;
+        width: 100%;
+        background: #101625;
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 10px 5% 20px;
+        display: none;
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .nav-links li a {
+        display: block;
+        padding: 12px 0;
+      }
+
+      .nav-cta {
+        display: inline-block !important;
+        width: fit-content;
+        margin-top: 8px;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .hero {
+        min-height: 620px;
+      }
+
+      .hero h1 {
+        letter-spacing: -2px;
+      }
+
+      .hero-description {
+        font-size: 1rem;
+      }
+
+      .projects-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .contact-form {
+        padding: 22px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+      }
+
+      .reveal {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+
+  <header class="navbar">
+    <div class="container nav-content">
+
+      <a href="#home" class="logo">
+        IK<span>.</span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+        aria-controls="navLinks">
+        ☰
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#contact" class="nav-cta">Let's Talk</a></li>
+      </ul>
+
+    </div>
+  </header>
+
+
+  <main>
+
+    <!-- HERO -->
+
+    <section class="hero" id="home">
+      <div class="container">
+
+        <div class="hero-content reveal">
+
+          <div class="availability">
+            <span class="availability-dot"></span>
+            Cloud Engineering | Open to Opportunities
+          </div>
+
+          <p class="eyebrow">Hello, I'm Ibrahim Khatir</p>
+
+          <h1>
+            Building the<br>
+            <span class="gradient-text">Cloud Infrastructure</span>
+            of Tomorrow.
+          </h1>
+
+          <p class="hero-description">
+            Cloud Engineer focused on AWS, infrastructure automation,
+            and scalable cloud solutions. I enjoy building secure,
+            reliable infrastructure and turning technical challenges
+            into practical solutions.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">
+              Explore My Work →
+            </a>
+
+            <a href="#contact" class="btn btn-secondary">
+              Get In Touch
+            </a>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ABOUT & SKILLS -->
+
+    <section class="section" id="about">
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <p class="eyebrow">Get to Know Me</p>
+          <h2>About Me & My Skills</h2>
+        </div>
+
+        <div class="about-grid">
+
+          <div class="about-text reveal">
+
+            <p>
+              I'm Ibrahim Khatir, an aspiring Cloud Engineer with a
+              background in Accounting Information Systems and a
+              strong interest in cloud computing and infrastructure.
+            </p>
+
+            <p>
+              My focus is on AWS cloud services, infrastructure as
+              code, containerization, and Linux-based environments.
+              Through hands-on projects and continuous learning,
+              I'm developing practical skills to design, deploy,
+              and manage cloud infrastructure.
+            </p>
+
+            <p>
+              I believe in learning by building, solving real-world
+              problems, and continuously improving my technical skills.
+            </p>
+
+            <div class="about-highlight">
+              "Building practical solutions. Learning continuously.
+              Growing in the cloud."
+            </div>
+
+          </div>
+
+          <div class="skills-grid reveal">
+
+            <div class="skill"><span>▹</span> AWS Cloud</div>
+            <div class="skill"><span>▹</span> Linux</div>
+            <div class="skill"><span>▹</span> Networking</div>
+            <div class="skill"><span>▹</span> Terraform</div>
+            <div class="skill"><span>▹</span> Docker</div>
+            <div class="skill"><span>▹</span> Kubernetes</div>
+            <div class="skill"><span>▹</span> IAM & VPC</div>
+            <div class="skill"><span>▹</span> Git & GitHub</div>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- PROJECTS -->
+
+    <section class="section" id="projects">
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <p class="eyebrow">Selected Work</p>
+          <h2>Featured Projects</h2>
+          <p class="section-description">
+            A selection of cloud engineering projects showcasing
+            my hands-on experience with AWS and infrastructure.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+
+          <!-- PROJECT 1 -->
+
+          <article class="project-card reveal">
+
+            <div class="project-visual">
+              ☁️
+            </div>
+
+            <div class="project-content">
+
+              <span class="project-number">PROJECT 01</span>
+
+              <h3>Secure Static Web Hosting</h3>
+
+              <p>
+                Designed and deployed a secure static website using
+                Amazon S3 and CloudFront, implementing private bucket
+                access and Origin Access Control.
+              </p>
+
+              <div class="tags">
+                <span class="tag">AWS S3</span>
+                <span class="tag">CloudFront</span>
+                <span class="tag">IAM</span>
+                <span class="tag">Terraform</span>
+              </div>
+
+              <div class="project-links">
+                <a href="https://github.com/ibrahim-khatir"
+                   target="_blank" rel="noopener noreferrer">
+                  GitHub ↗
+                </a>
+              </div>
+
+            </div>
+          </article>
+
+
+          <!-- PROJECT 2 -->
+
+          <article class="project-card reveal">
+
+            <div class="project-visual">
+              ⚡
+            </div>
+
+            <div class="project-content">
+
+              <span class="project-number">PROJECT 02</span>
+
+              <h3>Event-Driven Serverless API</h3>
+
+              <p>
+                Built a serverless application using AWS Lambda
+                and API Gateway, with IAM permissions and
+                environment-based configuration.
+              </p>
+
+              <div class="tags">
+                <span class="tag">AWS Lambda</span>
+                <span class="tag">API Gateway</span>
+                <span class="tag">IAM</span>
+                <span class="tag">Serverless</span>
+              </div>
+
+              <div class="project-links">
+                <a href="https://github.com/ibrahim-khatir"
+                   target="_blank" rel="noopener noreferrer">
+                  GitHub ↗
+                </a>
+              </div>
+
+            </div>
+          </article>
+
+
+          <!-- PROJECT 3 -->
+
+          <article class="project-card reveal">
+
+            <div class="project-visual">
+              🏗️
+            </div>
+
+            <div class="project-content">
+
+              <span class="project-number">PROJECT 03</span>
+
+              <h3>Multi-AZ Cloud Architecture</h3>
+
+              <p>
+                Designed a highly available AWS architecture
+                using a multi-AZ VPC, EC2 Auto Scaling,
+                Elastic Load Balancing, and RDS.
+              </p>
+
+              <div class="tags">
+                <span class="tag">AWS VPC</span>
+                <span class="tag">EC2</span>
+                <span class="tag">ELB</span>
+                <span class="tag">RDS</span>
+              </div>
+
+              <div class="project-links">
+                <a href="https://github.com/ibrahim-khatir"
+                   target="_blank" rel="noopener noreferrer">
+                  GitHub ↗
+                </a>
+              </div>
+
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- CONTACT -->
+
+    <section class="section" id="contact">
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <p class="eyebrow">Get In Touch</p>
+          <h2>Let's Work Together</h2>
+          <p class="section-description">
+            Interested in working together, discussing cloud
+            engineering, or exploring new opportunities?
+            Feel free to reach out.
+          </p>
+        </div>
+
+        <div class="contact-wrapper">
+
+          <div class="contact-info reveal">
+
+            <h3>Let's Connect.</h3>
+
+            <p>
+              I'm always open to connecting with professionals,
+              recruiters, and people passionate about cloud
+              computing and technology.
+            </p>
+
+            <div class="social-links">
+
+              <a href="https://github.com/ibrahim-khatir"
+                 target="_blank" rel="noopener noreferrer">
+                ↗ GitHub
+              </a>
+
+              <a href="https://www.linkedin.com/in/ibrahim-khatir-45a871229/"
+                 target="_blank" rel="noopener noreferrer">
+                ↗ LinkedIn
+              </a>
+
+            </div>
+
+          </div>
+
+
+          <!-- NETLIFY CONTACT FORM -->
+
+          <form
+            class="contact-form reveal"
+            name="contact"
+            method="POST"
+            data-netlify="true"
+            netlify-honeypot="bot-field"
+            action="/success.html">
+
+            <input type="hidden" name="form-name" value="contact">
+
+            <p hidden>
+              <label>
+                Don't fill this out:
+                <input name="bot-field">
+              </label>
+            </p>
+
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="John Doe"
+                autocomplete="name"
+                required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="john@example.com"
+                autocomplete="email"
+                required>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input
+                type="text"
+                id="subject"
+                name="subject"
+                placeholder="How can I help?"
+                required>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Your Message</label>
+              <textarea
+                id="message"
+                name="message"
+                placeholder="Write your message here..."
+                required></textarea>
+            </div>
+
+            <button type="submit"
+                    class="btn btn-primary form-submit">
+              Send Message →
+            </button>
+
+          </form>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+
+  <footer>
+    <div class="container">
+      <p>
+        © <span id="year"></span> Ibrahim Khatir.
+        Built with passion for technology.
+      </p>
+    </div>
+  </footer>
+
+
+  <!-- JAVASCRIPT -->
+
+  <script>
+
+    // Mobile navigation
+
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    menuToggle.addEventListener("click", () => {
+      const isOpen = navLinks.classList.toggle("active");
+
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
+      menuToggle.textContent = isOpen ? "✕" : "☰";
+    });
+
+    // Close mobile menu after clicking a link
+
+    document.querySelectorAll(".nav-links a").forEach(link => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("active");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.textContent = "☰";
+      });
+    });
+
+    // Dynamic footer year
+
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+
+    // Scroll reveal animations
+
+    const revealElements = document.querySelectorAll(".reveal");
+
+    if ("IntersectionObserver" in window) {
+      const observer = new IntersectionObserver((entries) => {
+
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            observer.unobserve(entry.target);
+          }
+        });
+
+      }, {
+        threshold: 0.12
+      });
+
+      revealElements.forEach(element => {
+        observer.observe(element);
+      });
+
+    } else {
+      revealElements.forEach(element => {
+        element.classList.add("visible");
+      });
+    }
+
+  </script>
+
+</body>
+</html>
